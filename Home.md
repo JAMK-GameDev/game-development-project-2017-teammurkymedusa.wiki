@@ -6,7 +6,7 @@ note: team name is a placeholder
 
 We pitched our game ideas to each other. Here they are:
 
-* Ronnie: [Mosquito RPG]()
+* Ronnie: [Mosquito RPG](Game-Idea-Mosquito-Rpg)
 * Toni: [Ragpicker Run](Game-Idea-Ragpicker-Run)
 * Markus: [QuickTime Event Tournament Fighter]()
 * Matias: [Hill climb racing in the sky](http://kivikoura.gitlab.io/gdj/pitch-please.html)
