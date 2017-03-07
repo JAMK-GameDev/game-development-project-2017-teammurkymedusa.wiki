@@ -7,7 +7,7 @@ note: team name is a placeholder
 We pitched our game ideas to each other. Here they are:
 
 * Ronnie: [Mosquito RPG]()
-* Toni: [Ragpicker Run](game-idea:-ragpicker-run.md)
+* Toni: [Ragpicker Run](game-idea-ragpicker-run.md)
 * Markus: [QuickTime Event Tournament Fighter]()
 * Matias: [Hill climb racing in the sky](http://kivikoura.gitlab.io/gdj/pitch-please.html)
 * Atro: [Wipeout clone]()
