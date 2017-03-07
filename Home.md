@@ -9,7 +9,7 @@ note: team name is a placeholder
 |---|---|---|
 |Atro Lähdemäki|[Eurybus](https://github.com/Eurybus)|Programmer|
 |Matias Kivikoura|[Kivikoura](https://github.com/Kivikoura)|Programmer & Audio|
-|Markus ... |[Fassault](https://github.com/Fassault)|Artist|
+|Markus Heikkilä|[Fassault](https://github.com/Fassault)|Artist|
 |Mia Kujala|[]()|Artist|
 |Ronnie Nygren|[RedPanduzer](https://github.com/RedPanduzer)|Designer|
 |Tulathorn|[Tulathorn](https://github.com/Tulathorn)|Manager|
