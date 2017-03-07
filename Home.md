@@ -1,0 +1,13 @@
+# Welcome to TeamMurkyMedusa wiki!
+
+note: team name is a placeholder
+
+## 7.3. - Game ideas
+
+We pitched our game ideas to each other. Here they are:
+
+* Ronnie: [Mosquito RPG]()
+* Toni: []()
+* Markus: [Arena quicktime game]()
+* Matias: [Hill climb racing in the sky]()
+* Atro: [Wipeout clone]()
