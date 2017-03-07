@@ -9,7 +9,7 @@ We pitched our game ideas to each other. Here they are:
 |First name|GitHub Nick|Game idea|
 |---|---|---|
 |Ronnie|RedPanduzer|[Mosquito RPG](Game-Idea-Mosquito-Rpg)|
-|Toni|(Tulathorn)|[Ragpicker Run](Game-Idea-Ragpicker-Run)|
+|Toni|Tulathorn|[Ragpicker Run](Game-Idea-Ragpicker-Run)|
 |Markus|Fassault|[QuickTime Event Tournament Fighter](QuickTime-Event-Tournament-Fighter)|
 |Matias|Kivikoura|[Hill climb racing in the sky](http://kivikoura.gitlab.io/gdj/pitch-please.html)|
 |Atro|Eurybus|[Wipeout clone](Game-Idea-WipeOut-Clone)|
