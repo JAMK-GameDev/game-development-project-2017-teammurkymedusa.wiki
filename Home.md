@@ -8,7 +8,7 @@ note: team name is a placeholder
 |Name|GitHub Nick|Role|Journal link|
 |---|---|---|---|
 |Atro Lähdemäki|[Eurybus](https://github.com/Eurybus)|Programmer|[Link](http://eurybus.gitlab.io/gdj/)|
-|Matias Kivikoura|[Kivikoura](https://github.com/Kivikoura)|Programmer & Audio|[](http://kivikoura.gitlab.io/gdj/)|
+|Matias Kivikoura|[Kivikoura](https://github.com/Kivikoura)|Programmer & Audio|[Link](http://kivikoura.gitlab.io/gdj/)|
 |Markus Heikkilä|[Fassault](https://github.com/Fassault)|Artist|[Add this]()|
 |Mia Kujala|[]()|Artist|[Add this]()|
 |Ronnie Nygren|[RedPanduzer](https://github.com/RedPanduzer)|Designer|[Add this]()|
