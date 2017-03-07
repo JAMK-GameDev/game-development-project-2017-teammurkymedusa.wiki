@@ -12,7 +12,7 @@ note: team name is a placeholder
 |Markus Heikkilä|[Fassault](https://github.com/Fassault)|Artist|[Add this]()|
 |Mia Kujala|[]()|Artist|[Add this]()|
 |Ronnie Nygren|[RedPanduzer](https://github.com/RedPanduzer)|Designer|[Add this]()|
-|Tulathorn|[Tulathorn](https://github.com/Tulathorn)|Manager|[Link](https://medium.com/gamedev101)|
+|Tulathorn "Toni"|[Tulathorn](https://github.com/Tulathorn)|Manager|[Link](https://medium.com/gamedev101)|
 ## 7.3. - Game ideas
 
 We pitched our game ideas to each other. Here they are:
