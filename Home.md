@@ -1,6 +1,7 @@
 # Welcome to TeamMurkyMedusa wiki!
 
 Course wiki: [link](https://github.com/JAMK-IT/TTOW0211-221-game-development)
+
 note: team name is a placeholder
 
 ## 7.3. - Game ideas
