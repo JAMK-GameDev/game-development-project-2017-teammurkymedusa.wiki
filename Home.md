@@ -8,6 +8,6 @@ We pitched our game ideas to each other. Here they are:
 
 * Ronnie: [Mosquito RPG]()
 * Toni: []()
-* Markus: [Arena quicktime game]()
+* Markus: [QuickTime Event Tournament Fighter]()
 * Matias: [Hill climb racing in the sky](http://kivikoura.gitlab.io/gdj/pitch-please.html)
 * Atro: [Wipeout clone]()
