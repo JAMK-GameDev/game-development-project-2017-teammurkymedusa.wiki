@@ -5,14 +5,14 @@ Course wiki: [link](https://github.com/JAMK-IT/TTOW0211-221-game-development)
 note: team name is a placeholder
 
 ## Roles
-|Name|GitHub Nick|Role|
-|---|---|---|
-|Atro Lähdemäki|[Eurybus](https://github.com/Eurybus)|Programmer|
-|Matias Kivikoura|[Kivikoura](https://github.com/Kivikoura)|Programmer & Audio|
-|Markus Heikkilä|[Fassault](https://github.com/Fassault)|Artist|
-|Mia Kujala|[]()|Artist|
-|Ronnie Nygren|[RedPanduzer](https://github.com/RedPanduzer)|Designer|
-|Tulathorn|[Tulathorn](https://github.com/Tulathorn)|Manager|
+|Name|GitHub Nick|Role|Journal link|
+|---|---|---|---|
+|Atro Lähdemäki|[Eurybus](https://github.com/Eurybus)|Programmer|[Link](http://eurybus.gitlab.io/gdj/)|
+|Matias Kivikoura|[Kivikoura](https://github.com/Kivikoura)|Programmer & Audio|[](http://kivikoura.gitlab.io/gdj/)|
+|Markus Heikkilä|[Fassault](https://github.com/Fassault)|Artist|[Add this]()|
+|Mia Kujala|[]()|Artist|[Add this]()|
+|Ronnie Nygren|[RedPanduzer](https://github.com/RedPanduzer)|Designer|[Add this]()|
+|Tulathorn|[Tulathorn](https://github.com/Tulathorn)|Manager|[Add this]()|
 ## 7.3. - Game ideas
 
 We pitched our game ideas to each other. Here they are:
