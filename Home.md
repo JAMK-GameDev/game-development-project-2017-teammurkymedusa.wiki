@@ -13,3 +13,4 @@ We pitched our game ideas to each other. Here they are:
 |Markus|Fassault|[QuickTime Event Tournament Fighter](QuickTime-Event-Tournament-Fighter)|
 |Matias|Kivikoura|[Hill climb racing in the sky](http://kivikoura.gitlab.io/gdj/pitch-please.html)|
 |Atro|Eurybus|[Wipeout clone](Game-Idea-WipeOut-Clone)|
+|Mia|N/A|N/A|
