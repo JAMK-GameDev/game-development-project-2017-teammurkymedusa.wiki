@@ -33,6 +33,8 @@ initial game concept defined|:-1:|
 
 ## Task completion
 
+|Item|Status :+1:/:-1:|
+|---|---|
 |Each task has clearly exit criteria ("defined definition of done")|:-1:|
 |Criterias are publicly available to the team|:-1:|
 |Stakeholders are in agreement on what the exit criteria are|:-1:|
