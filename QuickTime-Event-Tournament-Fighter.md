@@ -1,6 +1,6 @@
 I pitch about Quick Time event based Tournament Fighter.
 
-# Story
+##  Idea
 
 Win your other contestants, and become the champion of the tournament.
 
