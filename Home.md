@@ -13,7 +13,18 @@ note: team name is a placeholder
 |Mia Kujala|[]()|Artist|[Add this]()|
 |Ronnie Nygren|[RedPanduzer](https://github.com/RedPanduzer)|Designer|[Add this]()|
 |Tulathorn "Toni"|[Tulathorn](https://github.com/Tulathorn)|Manager|[Link](https://medium.com/gamedev101)|
-## 7.3. - Game ideas
+
+## Project checklist
+[Complete pre-production checklist](Pre-Production-Checklist)
+
+|Item|Status :+1:/:-1:|
+|---|---|
+|Concept|:-1:|
+|Game Requirements|:-1:|
+|Progress tracking|:-1:|
+|Task Completion|:-1:|
+
+## Game ideas
 
 We pitched our game ideas to each other. Here they are:
 
