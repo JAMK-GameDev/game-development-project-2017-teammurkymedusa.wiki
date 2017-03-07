@@ -10,4 +10,4 @@ We pitched our game ideas to each other. Here they are:
 * Toni: [Ragpicker Run](Game-Idea:-Ragpicker-Run.md)
 * Markus: [QuickTime Event Tournament Fighter]()
 * Matias: [Hill climb racing in the sky](http://kivikoura.gitlab.io/gdj/pitch-please.html)
-* Atro: [Wipeout clone]()
+* Atro: [Wipeout clone](Game-Idea-WipeOut-Clone)
