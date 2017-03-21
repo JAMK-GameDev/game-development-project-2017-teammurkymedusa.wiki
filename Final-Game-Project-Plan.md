@@ -636,7 +636,7 @@ remove them is found.</span></p>
 </div>
 
 <p class=MsoNormal><span style='color:#1F4D78;text-transform:uppercase;
-letter-spacing:.75pt'><a href="https://raw.githubusercontent.com/JAMK-GameDev/game-development-project-2017-teammurkymedusa/detached-assets/gantt_airpostman.png" target="_"><img src="https://raw.githubusercontent.com/JAMK-GameDev/game-development-project-2017-teammurkymedusa/detached-assets/gantt_airpostman.png" alt="gantt here" /></a></span></p>
+letter-spacing:.75pt'><a href="https://raw.githubusercontent.com/JAMK-GameDev/game-development-project-2017-teammurkymedusa/detached-assets/gantt_airpostman.png" target="_blank"><img src="https://raw.githubusercontent.com/JAMK-GameDev/game-development-project-2017-teammurkymedusa/detached-assets/gantt_airpostman.png" alt="gantt here" /></a></span></p>
 
 <p class=MsoNormal><span class=Heading3Char><span lang=EN-US>&nbsp;</span></span></p>
 
