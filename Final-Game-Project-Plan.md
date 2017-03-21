@@ -636,8 +636,7 @@ remove them is found.</span></p>
 </div>
 
 <p class=MsoNormal><span style='color:#1F4D78;text-transform:uppercase;
-letter-spacing:.75pt'><img width=473 height=343 id="Picture 6"
-src="MurkyMedusaGPPhtml.fld/image001.png"></span></p>
+letter-spacing:.75pt'>#insert image here#</span></p>
 
 <p class=MsoNormal><span class=Heading3Char><span lang=EN-US>&nbsp;</span></span></p>
 
