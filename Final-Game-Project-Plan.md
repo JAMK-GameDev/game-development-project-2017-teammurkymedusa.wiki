@@ -13,105 +13,105 @@ style='color:windowtext;display:none;text-decoration:none'>3</span></a></span></
 <p class=MsoToc1><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856159"><span
 lang=EN-US>1 Description of project and end result</span><span
 style='color:windowtext;display:none;text-decoration:none'> </span><span
-style='color:windowtext;display:none;text-decoration:none'>3</span></a></span></span></p>
+style='color:windowtext;display:none;text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc3><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856160">1.1<span
 lang=EN-GB style='font-size:12.0pt;line-height:115%;color:windowtext;
 text-decoration:none'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Background
 &amp; starting points<span style='color:windowtext;display:none;text-decoration:
-none'>. </span><span style='color:windowtext;display:none;text-decoration:none'>3</span></a></span></span></p>
+none'>. </span><span style='color:windowtext;display:none;text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc3><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856161">1.2<span
 lang=EN-GB style='font-size:12.0pt;line-height:115%;color:windowtext;
 text-decoration:none'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Goals &amp;
 tasks<span style='color:windowtext;display:none;text-decoration:none'>. </span><span
-style='color:windowtext;display:none;text-decoration:none'>3</span></a></span></span></p>
+style='color:windowtext;display:none;text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc3><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856162">1.3<span
 lang=EN-GB style='font-size:12.0pt;line-height:115%;color:windowtext;
 text-decoration:none'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Rights<span
 style='color:windowtext;display:none;text-decoration:none'>. </span><span
-style='color:windowtext;display:none;text-decoration:none'>3</span></a></span></span></p>
+style='color:windowtext;display:none;text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc1><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856163"><span
 lang=EN-US>2. Project organisation</span><span style='color:windowtext;
 display:none;text-decoration:none'>. </span><span style='color:windowtext;
-display:none;text-decoration:none'>3</span></a></span></span></p>
+display:none;text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc3><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856164"><span
 lang=EN-US>2.1 Introduction</span><span style='color:windowtext;display:none;
 text-decoration:none'>. </span><span style='color:windowtext;display:none;
-text-decoration:none'>3</span></a></span></span></p>
+text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc3><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856165">Organisation<span
 style='color:windowtext;display:none;text-decoration:none'>. </span><span
-style='color:windowtext;display:none;text-decoration:none'>3</span></a></span></span></p>
+style='color:windowtext;display:none;text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc1><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856166"><span
 lang=EN-US style='font-family:Garamond'>3</span><span lang=EN-US
 style='background:transparent'>. Time goals</span><span style='color:windowtext;
 display:none;text-decoration:none'>. </span><span style='color:windowtext;
-display:none;text-decoration:none'>4</span></a></span></span></p>
+display:none;text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc1><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856167"><span
 lang=EN-US>4. Quality assurance</span><span style='color:windowtext;display:
 none;text-decoration:none'>. </span><span style='color:windowtext;display:none;
-text-decoration:none'>4</span></a></span></span></p>
+text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc3><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856168"><span
 lang=EN-US>Used methods, tools and standards</span><span style='color:windowtext;
 display:none;text-decoration:none'>. </span><span style='color:windowtext;
-display:none;text-decoration:none'>4</span></a></span></span></p>
+display:none;text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc3><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856169"><span
 lang=EN-US>4.1 Documentations</span><span style='color:windowtext;display:none;
 text-decoration:none'>. </span><span style='color:windowtext;display:none;
-text-decoration:none'>4</span></a></span></span></p>
+text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc3><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856170"><span
 lang=EN-US>4.2 Risk management</span><span style='color:windowtext;display:
 none;text-decoration:none'>. </span><span style='color:windowtext;display:none;
-text-decoration:none'>5</span></a></span></span></p>
+text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc3><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856171"><span
 lang=EN-US>4.3 Preview process</span><span style='color:windowtext;display:
 none;text-decoration:none'>. </span><span style='color:windowtext;display:none;
-text-decoration:none'>5</span></a></span></span></p>
+text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc1><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856172"><span
 lang=EN-US>5. Communication plan</span><span style='color:windowtext;
 display:none;text-decoration:none'>. </span><span style='color:windowtext;
-display:none;text-decoration:none'>5</span></a></span></span></p>
+display:none;text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc1><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856173"><span
 lang=EN-US>6. Ending project</span><span style='color:windowtext;display:none;
 text-decoration:none'> </span><span style='color:windowtext;display:none;
-text-decoration:none'>7</span></a></span></span></p>
+text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc3><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856174"><span
 lang=EN-US>6.1 Aftermatch</span><span style='color:windowtext;display:none;
 text-decoration:none'>. </span><span style='color:windowtext;display:none;
-text-decoration:none'>7</span></a></span></span></p>
+text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc3><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856175"><span
 lang=EN-US>6.2 Archiving</span><span style='color:windowtext;display:none;
 text-decoration:none'>. </span><span style='color:windowtext;display:none;
-text-decoration:none'>7</span></a></span></span></p>
+text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc1><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856176"><span
 lang=EN-US>7. Detailed task list</span><span style='color:windowtext;
 display:none;text-decoration:none'> </span><span style='color:windowtext;
-display:none;text-decoration:none'>7</span></a></span></span></p>
+display:none;text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc3><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856177"><span
 lang=EN-US>7.1 GANTT chart</span><span style='color:windowtext;display:none;
 text-decoration:none'>. </span><span style='color:windowtext;display:none;
-text-decoration:none'>7</span></a></span></span></p>
+text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoToc3><span class=MsoHyperlink><span lang=FI><a href="#_Toc477856178"><span
 lang=EN-US>7.2 General timeline</span><span style='color:windowtext;display:
 none;text-decoration:none'>. </span><span style='color:windowtext;display:none;
-text-decoration:none'>8</span></a></span></span></p>
+text-decoration:none'></span></a></span></span></p>
 
 <p class=MsoNormal><span lang=FI>&nbsp;</span></p>
 
