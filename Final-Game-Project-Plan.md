@@ -634,9 +634,9 @@ remove them is found.</span></p>
 <h3><a name="_Toc477856177"><span lang=EN-US>7.1 GANTT chart</span></a></h3>
 
 </div>
-
+![gantt here](https://raw.githubusercontent.com/JAMK-GameDev/game-development-project-2017-teammurkymedusa/detached-assets/gantt_airpostman.png)
 <p class=MsoNormal><span style='color:#1F4D78;text-transform:uppercase;
-letter-spacing:.75pt'>![gantt here](https://raw.githubusercontent.com/JAMK-GameDev/game-development-project-2017-teammurkymedusa/detached-assets/gantt_airpostman.png)</span></p>
+letter-spacing:.75pt'></span></p>
 
 <p class=MsoNormal><span class=Heading3Char><span lang=EN-US>&nbsp;</span></span></p>
 
